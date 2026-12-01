@@ -1538,7 +1538,7 @@
 3102236,'','Villefranche-De-Lauragais: Tertres Haut',43.41437,1.69921,2,-533255883
 3102237,'','Villefranche-De-Lauragais: Tertres Haut',43.41438,1.69921,2,-533255882
 3102238,'','Villefranche-De-Lauragais: Voltaire',43.39658,1.71821,2,-533255881
-3102239,'','Villefranche-De-Lauragais: Zone Industrielle',43.40023,1.70167,2,-533255880
+3102239,'','Villefranche-De-Lauragais: Zone Industrielle',43.40023,1.70162,2,-533255880
 3102243,'','Villematier: Mairie',43.82862,1.50983,2,-533255855
 3102244,'','Villematier: Mairie',43.82882,1.50967,2,-533255854
 3102245,'','Villematier: Navidals',43.83372,1.48049,2,-533255853
@@ -1566,8 +1566,8 @@
 3102276,'','Villeneuve-De-Riv: Seilhan',43.11741,0.66619,1,-533255759
 3102279,'','Villeneuve-Lès-Bouloc: Clos Mignon',43.79617,1.45300,2,-533255756
 3102280,'','Villeneuve-Lès-Bouloc: Clos Mignon',43.79681,1.45334,1,-533255734
-3102283,'','Villeneuve-Lès-Bouloc: Eurocentre',43.76531,1.37549,1,-533255731
-3102284,'','Villeneuve-Lès-Bouloc: Eurocentre',43.76530,1.37550,1,-533255730
+3102283,'','Villeneuve-Lès-Bouloc: Eurocentre',43.76546,1.37555,1,-533255731
+3102284,'','Villeneuve-Lès-Bouloc: Eurocentre',43.76519,1.37547,1,-533255730
 3102285,'','Castelnau-D''Estrétefonds: Eurocentre S',43.76498,1.37265,1,-533255729
 3102286,'','Villeneuve-Lès-Bouloc: Eurocentre S',43.76467,1.37353,1,-533255728
 3102291,'','Villeneuve-Lès-Bouloc: Grisou',43.77877,1.43110,1,-533255702
@@ -1766,6 +1766,7 @@
 3116568,'','Vaudreuille: Musée',43.43649,2.01951,2,-532210220
 3116570,'','Lherm: L''Orangerie',43.43221,1.23159,1,-532210197
 3116571,'','Lherm: L''Orangerie',43.43212,1.23062,1,-532210196
+3116572,'','Villefranche-De-Lauragais: Zone Industrielle',43.40020,1.70180,0,-532210195
 3116590,'','Auterive: Cimetière Rd622',43.35043,1.46124,2,-532210135
 3116593,'','Merville: Rue Des Pyrénées',43.71984,1.29155,0,-532210132
 3116594,'','Merville: Rue Des Pyrénées',43.71989,1.29183,0,-532210131
